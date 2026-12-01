@@ -639,7 +639,17 @@
       "recordedAt": "2026-12-01T11:25:53.929Z",
       "status": "skipped",
       "reason": "6-K without quarterly results"
+    },
+    {
+      "ticker": "MRVL",
+      "accession": "0001104659-26-133339",
+      "form": "8-K",
+      "recordedAt": "2026-12-01T21:26:41.872Z",
+      "status": "published",
+      "period": "Q3 FY27",
+      "reportDate": "2026-12-01",
+      "publishedAt": "2026-12-01T21:26:41.872Z"
     }
   ],
-  "checkedThrough": "2026-12-01T11:25:44.062Z"
+  "checkedThrough": "2026-12-01T21:25:44.758Z"
 }
