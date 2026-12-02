@@ -649,7 +649,17 @@
       "period": "Q3 FY27",
       "reportDate": "2026-12-01",
       "publishedAt": "2026-12-01T21:26:41.872Z"
+    },
+    {
+      "ticker": "CRM",
+      "accession": "0001108524-26-000258",
+      "form": "8-K",
+      "recordedAt": "2026-12-02T21:26:50.549Z",
+      "status": "blocked",
+      "period": "Q3 FY27",
+      "reportDate": "2026-12-02",
+      "reason": "guidance $12.14–12.29B does not match the release quote \"Initiates fourth quarter FY27 revenue guidance of $12.14 billion to $12.29 billion\""
     }
   ],
-  "checkedThrough": "2026-12-01T21:25:44.758Z"
+  "checkedThrough": "2026-12-02T21:25:48.599Z"
 }
