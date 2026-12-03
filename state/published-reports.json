@@ -659,7 +659,17 @@
       "period": "Q3 FY27",
       "reportDate": "2026-12-02",
       "reason": "guidance $12.14–12.29B does not match the release quote \"Initiates fourth quarter FY27 revenue guidance of $12.14 billion to $12.29 billion\""
+    },
+    {
+      "ticker": "SNOW",
+      "accession": "0001640147-26-000046",
+      "form": "8-K",
+      "recordedAt": "2026-12-03T11:06:38.486Z",
+      "status": "blocked",
+      "period": "Q3 FY27",
+      "reportDate": "2026-12-02",
+      "reason": "guidance $1.719–1.724B does not match the release quote \"Product revenue of $1,719 million to $1,724 million, representing 40% to 41% year-over-year growth\""
     }
   ],
-  "checkedThrough": "2026-12-02T21:25:48.599Z"
+  "checkedThrough": "2026-12-03T11:05:46.439Z"
 }
