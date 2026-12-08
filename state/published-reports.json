@@ -669,7 +669,15 @@
       "period": "Q3 FY27",
       "reportDate": "2026-12-02",
       "reason": "guidance $1.719–1.724B does not match the release quote \"Product revenue of $1,719 million to $1,724 million, representing 40% to 41% year-over-year growth\""
+    },
+    {
+      "ticker": "SKHY",
+      "accession": "0001193125-26-490199",
+      "form": "6-K",
+      "recordedAt": "2026-12-08T11:25:58.815Z",
+      "status": "skipped",
+      "reason": "6-K without quarterly results"
     }
   ],
-  "checkedThrough": "2026-12-03T11:05:46.439Z"
+  "checkedThrough": "2026-12-08T11:25:48.894Z"
 }
