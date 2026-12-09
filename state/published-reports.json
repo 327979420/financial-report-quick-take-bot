@@ -677,7 +677,17 @@
       "recordedAt": "2026-12-08T11:25:58.815Z",
       "status": "skipped",
       "reason": "6-K without quarterly results"
+    },
+    {
+      "ticker": "AVGO",
+      "accession": "0001730168-26-000089",
+      "form": "8-K",
+      "recordedAt": "2026-12-09T21:26:40.880Z",
+      "status": "blocked",
+      "period": "Q4 FY26",
+      "reportDate": "2026-12-09",
+      "reason": "conflict: 营收预期分歧会改变判断：TipRanks 给出 $34.89B、Sweden Herald（引 LSEG）给出 $34.88B，按这两家实际 $35.44B 为超预期；但 el-fondo.com 给出的一致预期是 $35.59B，按此为不及预期。另有一条 Benzinga 搜索结果标题写着“营收不及预期”，但页面无法打开，无法确认对应哪个季度。; needs one to three highlights, got 4"
     }
   ],
-  "checkedThrough": "2026-12-08T11:25:48.894Z"
+  "checkedThrough": "2026-12-09T21:25:48.490Z"
 }
