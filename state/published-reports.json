@@ -703,7 +703,17 @@
       "recordedAt": "2026-12-10T12:45:56.583Z",
       "status": "skipped",
       "reason": "6-K without quarterly results"
+    },
+    {
+      "ticker": "COST",
+      "accession": "0000909832-26-000181",
+      "form": "8-K",
+      "recordedAt": "2026-12-10T21:26:45.125Z",
+      "status": "blocked",
+      "period": "Q1 FY27",
+      "reportDate": "2026-12-10",
+      "reason": "conflict: EPS 口径影响结论：GAAP EPS $5.66 高于所有一致预期（$4.91–4.95），但其中含 $0.73 一次性收益（股权激励税收优惠 $0.13、特别股息税收优惠 $0.34、IEEPA 关税退款 $0.26）。剔除这些项目后，EPS 约为 $4.93（据新闻稿“EPS 增长 13.6%”、去年同口径 $4.34 推算），高于 Zacks 的约 $4.87，但低于 Alphastreet 的 $4.94 和 MarketBeat 的 $4.95。各来源未说明预期按哪种口径计算，EPS 判定可能从“超预期”变为“不及预期”，需人工确认。"
     }
   ],
-  "checkedThrough": "2026-12-10T12:45:46.585Z"
+  "checkedThrough": "2026-12-10T21:25:46.475Z"
 }
