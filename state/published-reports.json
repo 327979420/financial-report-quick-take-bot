@@ -695,7 +695,15 @@
       "recordedAt": "2026-12-10T11:45:54.285Z",
       "status": "skipped",
       "reason": "6-K without quarterly results"
+    },
+    {
+      "ticker": "SKHY",
+      "accession": "0001193125-26-492655",
+      "form": "6-K",
+      "recordedAt": "2026-12-10T12:45:56.583Z",
+      "status": "skipped",
+      "reason": "6-K without quarterly results"
     }
   ],
-  "checkedThrough": "2026-12-10T11:45:44.087Z"
+  "checkedThrough": "2026-12-10T12:45:46.585Z"
 }
