@@ -723,7 +723,15 @@
       "period": "Q2 FY27",
       "reportDate": "2026-12-14",
       "reason": "guidance $23.38–24.07B does not match the release quote \"Total revenues are expected to grow between 38% and 42% in constant currency and between 36% and 40% in USD.\"; highlight must be 1–40 characters: \"云基础设施（IaaS）营收同比 +146%，Abilene 吉瓦级 AI 数据中心提前完工\""
+    },
+    {
+      "ticker": "SKHY",
+      "accession": "0001193125-26-496654",
+      "form": "6-K",
+      "recordedAt": "2026-12-15T11:26:06.580Z",
+      "status": "skipped",
+      "reason": "6-K without quarterly results"
     }
   ],
-  "checkedThrough": "2026-12-14T21:25:46.170Z"
+  "checkedThrough": "2026-12-15T11:25:56.808Z"
 }
