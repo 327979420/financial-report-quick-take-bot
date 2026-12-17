@@ -755,7 +755,17 @@
       "recordedAt": "2026-12-17T11:25:57.881Z",
       "status": "skipped",
       "reason": "6-K without quarterly results"
+    },
+    {
+      "ticker": "ACN",
+      "accession": "0001467373-26-000056",
+      "form": "8-K",
+      "recordedAt": "2026-12-17T11:46:34.053Z",
+      "status": "blocked",
+      "period": "Q1 FY27",
+      "reportDate": "2026-12-17",
+      "reason": "conflict: 营收预期分歧会改变结论：Zacks（经INDmoney）为$19.33B，Seeking Alpha预览（经MyAllies）为$19.34B，按这两家营收$19.44B超预期；el-fondo引用的Finnhub共识为$19.58B，按它则不及预期。; revenue $19.44B is inside the target range $19.33–19.58B, so sources disagree on beat or miss; guidance $17.85–18.50B does not match the release quote \"Revenues | $17.85B – $18.50B\""
     }
   ],
-  "checkedThrough": "2026-12-17T11:25:48.044Z"
+  "checkedThrough": "2026-12-17T11:45:46.234Z"
 }
