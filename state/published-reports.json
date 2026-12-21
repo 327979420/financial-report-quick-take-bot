@@ -775,7 +775,15 @@
       "period": "Q1 FY27",
       "reportDate": "2026-12-17",
       "reason": "guidance $66.5–69.5B does not match the release quote \"Revenue\n| $68.0 billion ± $1.5 billion\""
+    },
+    {
+      "ticker": "SKHY",
+      "accession": "0001193125-26-503763",
+      "form": "6-K",
+      "recordedAt": "2026-12-21T11:26:22.817Z",
+      "status": "skipped",
+      "reason": "6-K without quarterly results"
     }
   ],
-  "checkedThrough": "2026-12-17T21:05:54.079Z"
+  "checkedThrough": "2026-12-21T11:26:12.976Z"
 }
