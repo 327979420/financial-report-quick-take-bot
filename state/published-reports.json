@@ -783,7 +783,15 @@
       "recordedAt": "2026-12-21T11:26:22.817Z",
       "status": "skipped",
       "reason": "6-K without quarterly results"
+    },
+    {
+      "ticker": "TSM",
+      "accession": "0001046179-26-000884",
+      "form": "6-K",
+      "recordedAt": "2026-12-23T11:05:59.375Z",
+      "status": "skipped",
+      "reason": "6-K without quarterly results"
     }
   ],
-  "checkedThrough": "2026-12-21T11:26:12.976Z"
+  "checkedThrough": "2026-12-23T11:05:49.559Z"
 }
