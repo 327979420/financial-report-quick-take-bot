@@ -807,6 +807,15 @@
       "recordedAt": "2026-12-28T11:06:04.804Z",
       "status": "skipped",
       "reason": "6-K without quarterly results"
+    },
+    {
+      "ticker": "SKHY",
+      "accession": "0001193125-26-513909",
+      "form": "6-K",
+      "recordedAt": "2026-12-30T11:06:01.878Z",
+      "status": "error",
+      "attempts": 1,
+      "reason": "SEC returned HTTP 504 for https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm"
     }
   ],
   "checkedThrough": "2026-12-28T11:05:54.752Z"
